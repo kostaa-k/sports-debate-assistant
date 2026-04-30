@@ -1,0 +1,8 @@
+anthropic>=0.40.0
+deepgram-sdk>=3.0.0
+python-dotenv>=1.0.0
+# PyAudio is required by deepgram-sdk's Microphone class.
+# Windows: pip install pipwin && pipwin install pyaudio
+# macOS:   brew install portaudio && pip install pyaudio
+# Linux:   sudo apt install python3-pyaudio
+pyaudio>=0.2.14
